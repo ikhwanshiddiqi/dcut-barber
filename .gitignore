@@ -1,0 +1,49 @@
+# Uploads & user content
+uploads/
+account/uploads/
+account/barber/uploads/
+screenshots/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHP
+composer.phar
+vendor/
+
+# Database & Config
+*.sql
+*.dump
+config.local.php
+
+# Logs & Debug
+*.log
+logs/
+debug/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.bak
+*~
